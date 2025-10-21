@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejemplo del objeto Math</title>
+</head>
+<body>
+  <h1>Uso del objeto Math en JavaScript</h1>
+  <p id="numero"></p>
+  <p id="raiz"></p>
+
+  <script>
+    // Generar número aleatorio entre 1 y 10
+    const numero = Math.floor(Math.random() * 10) + 1;
+
+    // Calcular su raíz cuadrada
+    const raiz = Math.sqrt(numero);
+
+    // Mostrar resultados en pantalla
+    document.getElementById("numero").textContent = 
+      "Número aleatorio generado: " + numero;
+    document.getElementById("raiz").textContent = 
+      "Raíz cuadrada del número: " + raiz.toFixed(2);
+  </script>
+</body>
+</html>
